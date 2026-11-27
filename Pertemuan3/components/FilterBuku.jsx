@@ -55,22 +55,15 @@ export default function FilterBuku({ daftarBuku }) {
                                     {buku.status}
                                 </span>
                             </div>
-
-                            <h2 className="mt-4 text-lg font-semibold text-slate-900">
-                                {buku.judul}
-                            </h2>
+                            <h2 className="mt-4 text-lg font-semibold text-slate-900">{buku.judul}</h2>
                             <p className="mt-0.5 text-xs text-slate-500">
                                 {buku.penulis} ({buku.tahun})
                             </p>
-                            <p className="mt-2 line-clamp-2 text-sm text-slate-600">
-                                {buku.ringkasan}
-                            </p>
+                            <p className="mt-2 line-clamp-2 text-sm text-slate-600">{buku.ringkasan}</p>
                         </div>
 
                         <div className="mt-5 flex items-center justify-between border-t border-slate-100 pt-4">
-                            <span className="text-xs font-medium text-slate-500">
-                                {buku.kategori}
-                            </span>
+                            <span className="text-xs font-medium text-slate-500">{buku.kategori}</span>
                             <Link
                                 href={`/buku/${buku.id}`}
                                 className="rounded-lg bg-slate-900 px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-slate-800"
